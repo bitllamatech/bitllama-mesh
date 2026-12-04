@@ -1,0 +1,1 @@
+node mesh.js models/model.gguf
